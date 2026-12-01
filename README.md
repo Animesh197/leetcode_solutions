@@ -273,6 +273,7 @@
 | [0553-optimal-division](https://github.com/Animesh197/leetcode_solutions/tree/master/0553-optimal-division) |
 | [0638-shopping-offers](https://github.com/Animesh197/leetcode_solutions/tree/master/0638-shopping-offers) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Animesh197/leetcode_solutions/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [0788-rotated-digits](https://github.com/Animesh197/leetcode_solutions/tree/master/0788-rotated-digits) |
 | [0799-champagne-tower](https://github.com/Animesh197/leetcode_solutions/tree/master/0799-champagne-tower) |
 | [0877-stone-game](https://github.com/Animesh197/leetcode_solutions/tree/master/0877-stone-game) |
 | [0935-knight-dialer](https://github.com/Animesh197/leetcode_solutions/tree/master/0935-knight-dialer) |
@@ -586,6 +587,7 @@
 | [0553-optimal-division](https://github.com/Animesh197/leetcode_solutions/tree/master/0553-optimal-division) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Animesh197/leetcode_solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0667-beautiful-arrangement-ii](https://github.com/Animesh197/leetcode_solutions/tree/master/0667-beautiful-arrangement-ii) |
+| [0788-rotated-digits](https://github.com/Animesh197/leetcode_solutions/tree/master/0788-rotated-digits) |
 | [0789-escape-the-ghosts](https://github.com/Animesh197/leetcode_solutions/tree/master/0789-escape-the-ghosts) |
 | [0836-rectangle-overlap](https://github.com/Animesh197/leetcode_solutions/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Animesh197/leetcode_solutions/tree/master/0877-stone-game) |
