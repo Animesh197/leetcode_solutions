@@ -581,6 +581,7 @@
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/Animesh197/leetcode_solutions/tree/master/0050-powx-n) |
 | [0172-factorial-trailing-zeroes](https://github.com/Animesh197/leetcode_solutions/tree/master/0172-factorial-trailing-zeroes) |
 | [0279-perfect-squares](https://github.com/Animesh197/leetcode_solutions/tree/master/0279-perfect-squares) |
 | [0292-nim-game](https://github.com/Animesh197/leetcode_solutions/tree/master/0292-nim-game) |
@@ -876,6 +877,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/Animesh197/leetcode_solutions/tree/master/0050-powx-n) |
 | [0486-predict-the-winner](https://github.com/Animesh197/leetcode_solutions/tree/master/0486-predict-the-winner) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Animesh197/leetcode_solutions/tree/master/3483-unique-3-digit-even-numbers) |
 ## Design
