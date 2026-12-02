@@ -362,6 +362,7 @@
 | [0539-minimum-time-difference](https://github.com/Animesh197/leetcode_solutions/tree/master/0539-minimum-time-difference) |
 | [0648-replace-words](https://github.com/Animesh197/leetcode_solutions/tree/master/0648-replace-words) |
 | [0721-accounts-merge](https://github.com/Animesh197/leetcode_solutions/tree/master/0721-accounts-merge) |
+| [0791-custom-sort-string](https://github.com/Animesh197/leetcode_solutions/tree/master/0791-custom-sort-string) |
 | [0806-number-of-lines-to-write-string](https://github.com/Animesh197/leetcode_solutions/tree/master/0806-number-of-lines-to-write-string) |
 | [0831-masking-personal-information](https://github.com/Animesh197/leetcode_solutions/tree/master/0831-masking-personal-information) |
 | [0856-score-of-parentheses](https://github.com/Animesh197/leetcode_solutions/tree/master/0856-score-of-parentheses) |
@@ -447,6 +448,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/Animesh197/leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0648-replace-words](https://github.com/Animesh197/leetcode_solutions/tree/master/0648-replace-words) |
 | [0721-accounts-merge](https://github.com/Animesh197/leetcode_solutions/tree/master/0721-accounts-merge) |
+| [0791-custom-sort-string](https://github.com/Animesh197/leetcode_solutions/tree/master/0791-custom-sort-string) |
 | [0846-hand-of-straights](https://github.com/Animesh197/leetcode_solutions/tree/master/0846-hand-of-straights) |
 | [0923-3sum-with-multiplicity](https://github.com/Animesh197/leetcode_solutions/tree/master/0923-3sum-with-multiplicity) |
 | [0939-minimum-area-rectangle](https://github.com/Animesh197/leetcode_solutions/tree/master/0939-minimum-area-rectangle) |
@@ -497,6 +499,7 @@
 | [0539-minimum-time-difference](https://github.com/Animesh197/leetcode_solutions/tree/master/0539-minimum-time-difference) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Animesh197/leetcode_solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0721-accounts-merge](https://github.com/Animesh197/leetcode_solutions/tree/master/0721-accounts-merge) |
+| [0791-custom-sort-string](https://github.com/Animesh197/leetcode_solutions/tree/master/0791-custom-sort-string) |
 | [0846-hand-of-straights](https://github.com/Animesh197/leetcode_solutions/tree/master/0846-hand-of-straights) |
 | [0870-advantage-shuffle](https://github.com/Animesh197/leetcode_solutions/tree/master/0870-advantage-shuffle) |
 | [0923-3sum-with-multiplicity](https://github.com/Animesh197/leetcode_solutions/tree/master/0923-3sum-with-multiplicity) |
