@@ -26,6 +26,7 @@
 | [0384-shuffle-an-array](https://github.com/Animesh197/leetcode_solutions/tree/master/0384-shuffle-an-array) |
 | [0399-evaluate-division](https://github.com/Animesh197/leetcode_solutions/tree/master/0399-evaluate-division) |
 | [0413-arithmetic-slices](https://github.com/Animesh197/leetcode_solutions/tree/master/0413-arithmetic-slices) |
+| [0436-find-right-interval](https://github.com/Animesh197/leetcode_solutions/tree/master/0436-find-right-interval) |
 | [0447-number-of-boomerangs](https://github.com/Animesh197/leetcode_solutions/tree/master/0447-number-of-boomerangs) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Animesh197/leetcode_solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Animesh197/leetcode_solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -164,6 +165,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0436-find-right-interval](https://github.com/Animesh197/leetcode_solutions/tree/master/0436-find-right-interval) |
 | [0528-random-pick-with-weight](https://github.com/Animesh197/leetcode_solutions/tree/master/0528-random-pick-with-weight) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Animesh197/leetcode_solutions/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/Animesh197/leetcode_solutions/tree/master/0719-find-k-th-smallest-pair-distance) |
@@ -501,6 +503,7 @@
 | [0148-sort-list](https://github.com/Animesh197/leetcode_solutions/tree/master/0148-sort-list) |
 | [0229-majority-element-ii](https://github.com/Animesh197/leetcode_solutions/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Animesh197/leetcode_solutions/tree/master/0347-top-k-frequent-elements) |
+| [0436-find-right-interval](https://github.com/Animesh197/leetcode_solutions/tree/master/0436-find-right-interval) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Animesh197/leetcode_solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0522-longest-uncommon-subsequence-ii](https://github.com/Animesh197/leetcode_solutions/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/Animesh197/leetcode_solutions/tree/master/0524-longest-word-in-dictionary-through-deleting) |
