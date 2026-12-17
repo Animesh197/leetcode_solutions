@@ -101,6 +101,7 @@
 | [1824-minimum-sideway-jumps](https://github.com/Animesh197/leetcode_solutions/tree/master/1824-minimum-sideway-jumps) |
 | [1872-stone-game-viii](https://github.com/Animesh197/leetcode_solutions/tree/master/1872-stone-game-viii) |
 | [1882-process-tasks-using-servers](https://github.com/Animesh197/leetcode_solutions/tree/master/1882-process-tasks-using-servers) |
+| [1947-maximum-compatibility-score-sum](https://github.com/Animesh197/leetcode_solutions/tree/master/1947-maximum-compatibility-score-sum) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Animesh197/leetcode_solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Animesh197/leetcode_solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/Animesh197/leetcode_solutions/tree/master/2029-stone-game-ix) |
@@ -321,6 +322,7 @@
 | [1626-best-team-with-no-conflicts](https://github.com/Animesh197/leetcode_solutions/tree/master/1626-best-team-with-no-conflicts) |
 | [1824-minimum-sideway-jumps](https://github.com/Animesh197/leetcode_solutions/tree/master/1824-minimum-sideway-jumps) |
 | [1872-stone-game-viii](https://github.com/Animesh197/leetcode_solutions/tree/master/1872-stone-game-viii) |
+| [1947-maximum-compatibility-score-sum](https://github.com/Animesh197/leetcode_solutions/tree/master/1947-maximum-compatibility-score-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Animesh197/leetcode_solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Animesh197/leetcode_solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Animesh197/leetcode_solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -701,6 +703,7 @@
 | [0526-beautiful-arrangement](https://github.com/Animesh197/leetcode_solutions/tree/master/0526-beautiful-arrangement) |
 | [0638-shopping-offers](https://github.com/Animesh197/leetcode_solutions/tree/master/0638-shopping-offers) |
 | [1386-cinema-seat-allocation](https://github.com/Animesh197/leetcode_solutions/tree/master/1386-cinema-seat-allocation) |
+| [1947-maximum-compatibility-score-sum](https://github.com/Animesh197/leetcode_solutions/tree/master/1947-maximum-compatibility-score-sum) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Animesh197/leetcode_solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Animesh197/leetcode_solutions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Animesh197/leetcode_solutions/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -956,6 +959,7 @@
 | [0526-beautiful-arrangement](https://github.com/Animesh197/leetcode_solutions/tree/master/0526-beautiful-arrangement) |
 | [0638-shopping-offers](https://github.com/Animesh197/leetcode_solutions/tree/master/0638-shopping-offers) |
 | [1096-brace-expansion-ii](https://github.com/Animesh197/leetcode_solutions/tree/master/1096-brace-expansion-ii) |
+| [1947-maximum-compatibility-score-sum](https://github.com/Animesh197/leetcode_solutions/tree/master/1947-maximum-compatibility-score-sum) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Animesh197/leetcode_solutions/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Minimax
 |  |
@@ -993,6 +997,7 @@
 | ------- |
 | [0526-beautiful-arrangement](https://github.com/Animesh197/leetcode_solutions/tree/master/0526-beautiful-arrangement) |
 | [0638-shopping-offers](https://github.com/Animesh197/leetcode_solutions/tree/master/0638-shopping-offers) |
+| [1947-maximum-compatibility-score-sum](https://github.com/Animesh197/leetcode_solutions/tree/master/1947-maximum-compatibility-score-sum) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -1145,4 +1150,32 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Animesh197/leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
+## Hungarian Algorithm
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Animesh197/leetcode_solutions/tree/master/1947-maximum-compatibility-score-sum) |
+## Bipartite Graph
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Animesh197/leetcode_solutions/tree/master/1947-maximum-compatibility-score-sum) |
+## Successive Shortest Path Algorithm
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Animesh197/leetcode_solutions/tree/master/1947-maximum-compatibility-score-sum) |
+## Matching (Graph)
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Animesh197/leetcode_solutions/tree/master/1947-maximum-compatibility-score-sum) |
+## Perfect Matching
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Animesh197/leetcode_solutions/tree/master/1947-maximum-compatibility-score-sum) |
+## Minimum-Cost Flow
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Animesh197/leetcode_solutions/tree/master/1947-maximum-compatibility-score-sum) |
+## Flow Network
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Animesh197/leetcode_solutions/tree/master/1947-maximum-compatibility-score-sum) |
 <!---LeetCode Topics End-->
