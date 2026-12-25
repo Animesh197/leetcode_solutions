@@ -214,6 +214,7 @@
 | [0449-serialize-and-deserialize-bst](https://github.com/Animesh197/leetcode_solutions/tree/master/0449-serialize-and-deserialize-bst) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Animesh197/leetcode_solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0542-01-matrix](https://github.com/Animesh197/leetcode_solutions/tree/master/0542-01-matrix) |
+| [0672-bulb-switcher-ii](https://github.com/Animesh197/leetcode_solutions/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/Animesh197/leetcode_solutions/tree/master/0721-accounts-merge) |
 | [1096-brace-expansion-ii](https://github.com/Animesh197/leetcode_solutions/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Animesh197/leetcode_solutions/tree/master/1202-smallest-string-with-swaps) |
@@ -462,6 +463,7 @@
 | [0449-serialize-and-deserialize-bst](https://github.com/Animesh197/leetcode_solutions/tree/master/0449-serialize-and-deserialize-bst) |
 | [0508-most-frequent-subtree-sum](https://github.com/Animesh197/leetcode_solutions/tree/master/0508-most-frequent-subtree-sum) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Animesh197/leetcode_solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0672-bulb-switcher-ii](https://github.com/Animesh197/leetcode_solutions/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/Animesh197/leetcode_solutions/tree/master/0721-accounts-merge) |
 | [0814-binary-tree-pruning](https://github.com/Animesh197/leetcode_solutions/tree/master/0814-binary-tree-pruning) |
 | [1202-smallest-string-with-swaps](https://github.com/Animesh197/leetcode_solutions/tree/master/1202-smallest-string-with-swaps) |
@@ -660,6 +662,7 @@
 | [0553-optimal-division](https://github.com/Animesh197/leetcode_solutions/tree/master/0553-optimal-division) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Animesh197/leetcode_solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0667-beautiful-arrangement-ii](https://github.com/Animesh197/leetcode_solutions/tree/master/0667-beautiful-arrangement-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Animesh197/leetcode_solutions/tree/master/0672-bulb-switcher-ii) |
 | [0788-rotated-digits](https://github.com/Animesh197/leetcode_solutions/tree/master/0788-rotated-digits) |
 | [0789-escape-the-ghosts](https://github.com/Animesh197/leetcode_solutions/tree/master/0789-escape-the-ghosts) |
 | [0836-rectangle-overlap](https://github.com/Animesh197/leetcode_solutions/tree/master/0836-rectangle-overlap) |
@@ -716,6 +719,7 @@
 | [0491-non-decreasing-subsequences](https://github.com/Animesh197/leetcode_solutions/tree/master/0491-non-decreasing-subsequences) |
 | [0526-beautiful-arrangement](https://github.com/Animesh197/leetcode_solutions/tree/master/0526-beautiful-arrangement) |
 | [0638-shopping-offers](https://github.com/Animesh197/leetcode_solutions/tree/master/0638-shopping-offers) |
+| [0672-bulb-switcher-ii](https://github.com/Animesh197/leetcode_solutions/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/Animesh197/leetcode_solutions/tree/master/1386-cinema-seat-allocation) |
 | [1947-maximum-compatibility-score-sum](https://github.com/Animesh197/leetcode_solutions/tree/master/1947-maximum-compatibility-score-sum) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Animesh197/leetcode_solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
