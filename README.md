@@ -650,6 +650,7 @@
 | [0279-perfect-squares](https://github.com/Animesh197/leetcode_solutions/tree/master/0279-perfect-squares) |
 | [0292-nim-game](https://github.com/Animesh197/leetcode_solutions/tree/master/0292-nim-game) |
 | [0313-super-ugly-number](https://github.com/Animesh197/leetcode_solutions/tree/master/0313-super-ugly-number) |
+| [0319-bulb-switcher](https://github.com/Animesh197/leetcode_solutions/tree/master/0319-bulb-switcher) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Animesh197/leetcode_solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0384-shuffle-an-array](https://github.com/Animesh197/leetcode_solutions/tree/master/0384-shuffle-an-array) |
 | [0447-number-of-boomerangs](https://github.com/Animesh197/leetcode_solutions/tree/master/0447-number-of-boomerangs) |
@@ -1107,6 +1108,7 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Animesh197/leetcode_solutions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Animesh197/leetcode_solutions/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Animesh197/leetcode_solutions/tree/master/1025-divisor-game) |
 ## Impartial Game
 |  |
