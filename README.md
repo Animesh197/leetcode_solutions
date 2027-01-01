@@ -183,6 +183,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Animesh197/leetcode_solutions/tree/master/0278-first-bad-version) |
 | [0436-find-right-interval](https://github.com/Animesh197/leetcode_solutions/tree/master/0436-find-right-interval) |
 | [0528-random-pick-with-weight](https://github.com/Animesh197/leetcode_solutions/tree/master/0528-random-pick-with-weight) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Animesh197/leetcode_solutions/tree/master/0718-maximum-length-of-repeated-subarray) |
@@ -1220,4 +1221,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Animesh197/leetcode_solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Animesh197/leetcode_solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
